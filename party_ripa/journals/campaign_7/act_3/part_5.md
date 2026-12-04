@@ -70,7 +70,7 @@ We're confused. We try many things. The minutes pass...
 
 So, sure, Penny thinks "why not" and asks, "What do you make of it?"
 
-Without turning, this young Vecna says, "Huh. What do I make of 'it'? I don't know that I want to say. You clearly haven't figured it out! Your choice of words demonstrates that you have no understanding of what this is."
+Without turning, this young Vecna says, "Huh. What do I make of 'it'? I don't know that I want to say. you clearly haven't figured it out! Your choice of words demonstrates that you have no understanding of what this is."
 
 He now turns to face us, amused. "You never figure it out, do you? No! You don't. You never figure it out. You're no threat to me!" - he turns and walks away. Francesc fires an arrow at the back of Vecna. It goes straight through him. We chase and try the rod. Again, straight through. As he steps outside the 'gazebo', he fades.
 
@@ -111,21 +111,21 @@ We go to and fro, trying to figure it out, getting nowhere. The Eyemongers end u
 
 Flurth goes "Hello?"
 
-A response! "What is 'hello'? I/we can hear you."
+"What is 'hello'?"
 
-Flurth asks, "Why did you save us from the Horror?"
+"I/we can hear you"
 
-"You do not belong here and cannot be pull down, you will perish."
+"Why did you save us from the Horror?"
 
-Francesc isn't sure what death is anymore, after what we've seen here. She asks, "I thought 'perish' was only a creation..."
+"You do not belong here and cannot be pull down, you will perish"
 
-"You would be in a bad state there!"
+"I thought perish was only a creation"
 
-"What kind of state?"
+"You would be in a bad state there" What kind of state?"
 
-"Forever pain."
+"Forever pain"
 
-Hmm. Yes, that would indeed be a bad state! He asks, "When's the last time something came here?"
+"When's the last time something came here?"
 
 "ALL time, lots, many people, come here forever. Anyone in particular?"
 
@@ -137,9 +137,7 @@ Hmm. Yes, that would indeed be a bad state! He asks, "When's the last time somet
 
 "Maybe, from when you came in? We - not sure; one million million?"
 
-We think they are referring to time as multiples of how long we've been here. It would probably be the only reference that makes much sense.
-
-Flurth asks, "What do you do?"
+"What do you do?"
 
 "We clean! We clean the things that make the thing painful. Sometimes they stick. Not everything can be digested."
 
@@ -147,9 +145,9 @@ Penny points - "Like that sword?"
 
 "No! No! Sword is not. Sword is new. Sword is maybe one thousand ago."
 
-We think we have been here is an hour or two, so the sword arrived only 1-2000 *hours* ago. So, "Who did this?" asks Urth.
+We figure that the length of time we've been here is an hour or two, so the sword is 1-2000 *hours* ago. So, "Who did this?" asks Urth.
 
-"We will ask / we will know" - they head out and via the telepathy we 'hear' half of that conversation. "A big sword flies through the empty space and into the beast. First time it has happened, never before. This is the only time it happens. The beast will not survive."
+"We will ask, we will know" - they head out and via the telepathy we 'hear' half of that conversation. "A big sword flies through the empty space and into the beast. First time it has happened, never before. This is the only time it happens. The beast will not survive."
 
 "Can you eat the sword?"
 
@@ -165,7 +163,7 @@ We try destroying the sword via the rod - if it were a lie? - with the rod; no g
 
 "So they used the rod to create order, as we perceive it."
 
-"The rod is one of the things they made that can do this but they can together also do this. They did this. There are some things they cannot have power over. Anything from the Before Times, because it does not belong to the After Time."
+"The rod is one o the things they made that can do this but they can together also do this. They did this. There are some things they cannot have power over. Anything from the Before Times, because it does not belong to the After Time."
 
 They became aware of the After Time gods at the end of a big battle at the end of the Before Time. Since then, the After Time was created and there were far fewer deaths of the gods.
 
@@ -175,7 +173,7 @@ We're still completely drawing blanks. Vecna wants seems to understand. But Vecn
 
 Penny has encouraged Thorin not to make her mistake; not to imply we don't already know what this thing is, if Thorin speaks to Vecna. Thorin decides to speak at the very end of Vecna's visit. Vecna is scribbling in a notebook; "Ah! That's it - wait..." - he's noticed Thorin - "...oh, you've picked a slice of time through force of will? Not as much of a pushover as I thought. It won't help you though. I've already figured it out."
 
-"Did it take you that long?" asks Thorin, cheekily.
+"Did it take you that long?"
 
 "Long? What is time? I have all the time int he world. I have *all* time. Time doesn't matter. But what's important is that I've figured it out. But..." - he has a faraway look; Thorin recognises it; he's scanning time; "...you haven' figured it out. You haven't figured out time. Well, I grant you that you've been able to find me here. Credit where credit is due! But while you can perceive something, you're not able to travel to it."
 
@@ -210,7 +208,7 @@ Mynos asks - "why have these gods died? What's the point of it? Is Vecna just on
 
 Thorin thinks he wants to put back the "old order". Well, given his notebook - "how do I do this?" - it seems more that he wants *his* version. Magic worked inside the creature, but without the usual rules. Outside, rules apply "normally" though. A spell has a cost. Thorin PER 28, everything seems entirely normal out here! Even to fine details. I mean - apart from gods being dead that should not be, but that's a symptom (we think!) not a cause.
 
-Mynos is still asking why he got rid of the gods. Penny repeats her prior thoughts - he wants to make his own rules. It's like going into a shop and trying to change how it sells things and all the prices; the shopkeeper would object! But Mynos draws his own analogies to ants - it seems that Vecna can just destroy gods almost at a whim (we're not sure about that, but in that earlier "vision" where he was getting rid of them, it certainly did seem easy enough).
+Mynos is still asking why he got rid of the gods. Penny repeats her prior thoughts - he wants to make his own rules. It's like going into a shop and trying to change how it sells things and all the prices; the shopkeeper would object! But Mynos draws his own analogies to ants - it seems that Vecna can just destroy gods almost at a whim (we're not sure about that, but in the vision where he was getting rid of them, it certainly did seem easy enough).
 
 So we spend _hours_ cataloguing gods! For some reason - we find at least a trace of every single god we've ever heard of, in this graveyard, at least not _fully_ devoured.
 
@@ -221,3 +219,4 @@ We're really stuck.
 We figure we'll have to go back in, and maybe view the visions from all of those gems to see if we can get any insight, like Vecna seemed to.
 
 (End of act 3, part 5)
+

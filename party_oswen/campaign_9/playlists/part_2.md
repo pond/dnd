@@ -8,7 +8,7 @@
 
 * (Ad Astra) Journey Sequence: The Roads Of Sigil
 
-### Chapter 1: Into The Everything
+### Chapter 1: Into the Everything
 
 * (Prey) Beyond The Great Planes: Fell Found
 * (Honour Amongst Thieves) Never Stop Failing: Revelations Of The Scholar (One Eye V / A World Destroyed / Be The Courier)
@@ -19,7 +19,7 @@
 * (Genshin Shimmering Vol 4) The Land Of Heart's Desire: Gifts And Goodbyes At The Gates
 * (Dragon Age Veilguard) Main Theme: Making A Bad Impression / Tavern Trouble / Run For It! / Aerial Battle
 
-### Chapter 2: Into Greater Difficulty
+### Chapter 2: A greater difficulty
 
 * (Ghost Of Tsushima Iki) Face The Judgment Of Your Ancestors: The Scorched Ground Between Planes / Fox Tales
 * (Ghost In The Shell Koukaku Kidoutai) Nightstalker: Very Hot Drinks / "...Remaining Who You Are"
@@ -32,7 +32,7 @@
 * (Distant Worlds - Music From Final Fantasy) Opening - Bombing Mission: Seeing Red At The Ruins (Kalimrax Down)
 * (Genshin Tleyaoyotl) Inheritance Of An Ancient Name: No Turning Back - Onto The River
 
-### Chapter 3: Into Fire
+### Chapter 3: The fire
 
 * (Genshin Shimmering Vol 3) The Name Is Legion: Arrival And Unloading / Scouting Above / An Good Excuse To Be Down There
 * (Back To The Future) He's Gone: Losing Hope Below (Maybe The Map Is Bad?!)
@@ -42,7 +42,7 @@
 * (Genshin Stellar Vol 5) Possente Legge E Formidabil Nume: The Riskiest Ploy - Invisible Infiltration
 * (Evangelion Wind Symphony Vol 2) E13_EWS_Amano&Kosei: "A Wise Warrior Knows When A Battle Is Not To Be Fought" - Impossible Rescue / Reunited / A Sudden Departure
 
-### Chapter 4: Into Future Darkness
+### Chapter 4: Future darkness
 
 * (Genshin Shimmering Vol 4) Tales From The Hills: The Extraordinary Reward
 * (Genshin Stellar Vol 5) Retaining Clouds Over A Clear Pool: A Way Home / "We're - We're Not Coming Back, Are We?"

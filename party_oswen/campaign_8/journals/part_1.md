@@ -16,7 +16,7 @@ A saving grace was her arrival in woods (at a Fey Wild crossing, not that she un
 
 She eventually arrived at a small inn standing alone on the road. She was taken in by the kindly innkeepers (**easter egg note - the inn at Ashara's Crossing, see Riglan, campaign 6**), who marvelled at what she considers her limited magic. The guests were interesting - they seemed to be some kind of secret society! They helped her with a backpack, some food and water, and sent her South, over a bridge over a river, and into a powerful nation which took her in - the city of Ordulin.
 
-People here look after each other (in essence, social security). She remembers are classic poor/poverty, hard work, farming kind of vibe where if you didn't earn, you didn't eat. This leans into the idea that she might not have come from this world as a result (unaware of the sheer size of Toril).
+People here look after each other (in essence, social security). The things she remembers distantly are classic poor/poverty, hard work, farming kind of vibe where if you didn't earn, you didn't eat. This leans into the idea that she might not have come from this world as a result (unaware of the sheer size of Toril).
 
 Dates in Toril are meaningless to her. People keep referring to times of trouble and **some scary war that happened some way North a few years ago**. Apparently she'd come from a forest close to that war, so they were asking her about it.
 
@@ -128,7 +128,7 @@ Perception 2+1=>3; she thinks she might see movement in the pumpkins but looks c
 
 A man stands there, looking out above her. "Down here!" "Oh! Hello... Oh! Oswen!" (remembered I think via DM dice roll) "I was just thinking about you. How strange! What are you doing here? Come in!"
 
-It's a beautiful cottage, but it's filled with too many things that feel - nostalgic. Fey things. It has 8 windows, set around this one single huge room - the whole farmhouse, just one room. A fireplace at one end has a bed nearby; opposite end of the big room is a big dining table, lots of shelves; there's a storage area for scrolls and books; three armchairs, each different. 
+It's a beautiful cottage, but it's filled with too many things that feel - nostalgic. Fey things. It has 8 windows, set around this one single huge room - the whole farmhouse, just one room. A fireplace at one end has a bed nearby; opposite end of the big room is a big dining table, lots of shelves; there's a storage area for scrolls and books; three armchairs, each different.
 
 He fusses about "not expecting people", tidies himself up, puts his walking stick into a rack with three others and chooses a smarter one. Straightens up a bit taller. "You must be hungry? Are you hungry? Do you eat?"
 

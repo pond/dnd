@@ -7,20 +7,21 @@
 ### Prologue
 
 * (Genshin Radiance) The Path Towards Tota'ch'imil: Into Gloom / A Curious Child
+**not a great prologue...**
 
-### Chapter 1: The Dark Side Of The Fey
+### Chapter 1: The dark side of the Fey
 
 * (Frieren S1) Qual: At The Inn
 * (Harry Potter Chamber) Cornish Pixies: Kindle's Dancing Lights - Following Brn / Fight The Shadows
 * (Assassin's Creed Unity) Nothing Is True: In Mourning / The Locket
-* (Andor S2 Vol 3) The Force Healer: Digging In Mist / The Hilt / Hurry Indoors
+* (Andor S02 Vol 3) The Force Healer: Digging In Mist / The Hilt / Hurry Indoors
 * (Death Stranding) Heartman: Promising Brn / Finding The Notebook / Realisation
 * (Doctor Who S5) The Sad Man With A Box: The Gathering Of Shadows / Sunbursts And Demons / Fog Upon Them
 
-### Chapter 2: Shattered Joy
+### Chapter 2: Shattered joy
 
 * (Death Stranding 2) Calculations: Across The Fields Of The Dead (Orvil And The Army)
-* (Yu-Peng Chen - 電影《蝴蝶公墓》原聲帶) 換裝: Eloitious Tanner Of Tanner Court
+* (Yu-Peng Chen - 電影《蝴蝶公墓》原聲帶) 換裝 =/= (The Butterfly Cemetery) Costume Change: Eloitious Tanner Of Tanner Court
 * (Joe Hisaishi - Works 3, DEAD 2 - The Abyss): Rendezous With Ranna
 * (Death Stranding 2) Should We Have Connected?: "Promise You Will Take Me With You?"
 * (Beserk) Avant La Tempete: The Trading Ruse / Eloren's Gambit (Negotiations Break Down)
@@ -30,14 +31,14 @@
 * (Frieren) Mirrored Lotus: Massive Victory (Everyone Lives)
 * (Genshin Radiance) Radiance Unfading: The Blade
 
-### Chapter 3: Daring Deeds
+### Chapter 3: Daring deeds
 
 * (Death Stranding 2) APAS: "Praise Lathander! Unbelievable Serendipity" / To The Teeth / We See The Forge
 * (Genshin Radiance) Evening's Ease: Casing The Joint Via A Gift Shop
 * (Dragonage Inquisition) The Wrath Of Heaven: Passwall To Forge / Inafina Takes Care Of A Problem / Evil Remade
 * (Mobile Suit Gundam Mercury) The Stolen Future: A Tense Wait For Eloitious And Ranna / The Big Bang (Didn't Shut Down The Forge)
-* (Andor S2 Vol 1) Seinar Avenger: Windwalk Escape / Pursued Up The Mountain / Into The Mists / Away!
-* ...: Escape Gloom / The Path To Find Nerys
+* (Andor S02 Vol 1) Seinar Avenger: Windwalk Escape / Pursued Up The Mountain / Into The Mists / Away!
+* (The Imitation Game) Night Research: Escape Gloom / The Path To Find Nerys
 * (Expanse S2) Sacrifice: A Sword Speaks / Mother And Child Reunited
 * (Assassin's Creed Unity) Welcome To The Brotherhood: Divination Of The Locket (A Shadar Kai Alliance?)
 

@@ -98,9 +98,9 @@ Oswen says, "You said, 'way of saving Oerth and Toril'"
 "How?"
 
 "I think the Incantarium knows that this rod is in the city. They must not be allowed to find it. They must not be allowed to absorb its magic or we are all lost. Our version of reality - the one that we want - will be gone forever when Vecna achieves his goal. **The only way to stop that happening is for you to get this safely to another vault.** There is another secret, safe location of the Golden Vault. I can't do it - I'm being watched. There is no way to the Ethereal from Sigil so I can't do that either. A friend of mine, **Inda Malayuri** is someone I trust very much . She is beyond reproach - a Deva - a being of pure goodness and light. She has a Spelljammer."
- 
+
 "A what?!"
- 
+
 "A ship that can traverse planes. She knows how to slip undetected through the Astral Plane to the edge of the Deep Ethereal - to the Golden Vault's location of **The Radiant Citadel** where it should be safe from the Incantarium. Either way it gives us a chance to get that piece to the people who have the other pieces, or will have. Either way it cannot stay here in Sigil. If I am right, and the planes start falling, it may reach a tipping point where the Lady Of Pain does something she has not done for a very long time. She will close *all* the doors. That would make it impossible for the rod to be completed. Inda Malayuri and her crew are on the **Lambent Zenith**, at a Skydock in the Outlands, near the city of **Trade Gate**.
 
 Oswen looks at Bel, in particular, and thinks of herself too. Of course she zoned out earlier - her world will be destroyed with everyone on it, including Leonidas and all the others she cares about so deeply. But what of the Fey, of Bel's people? "If Toril falls, what happens to intersecting planes, like the Fey Wild?"
@@ -420,7 +420,7 @@ Trade Gate is relatively nearby. It only takes another couple of hours of walkin
 
 The rest of us are a bit oblivious (VERY low insight rolls!) but Bel (16) picks up on something... They've done - *soemthing*. He asks! "Why are you avoiding Trade Gate?" "We certainly haven't taken anything we shouldn't have taken!" "So no biscuits or cup cakes or anything, then?" - there's a pensive quiet. Bel winks and says, "Your secret is safe with us."
 
-Oswen thanks them. She fetches the Brigganock / Kored alliance music box. She explains what it is and shows how it work. They seem astounded that it can make magic! They all take off hats and bow. We bow in return.
+Oswen thanks them. She fetches the Brigganock / Korred alliance music box. She explains what it is and shows how it work. They seem astounded that it can make magic! They all take off hats and bow. We bow in return.
 
 "It has been a pleasure to cross paths with you and we shall see each other again one day - in the stars or the stage!" - they turn, and scamper off.
 

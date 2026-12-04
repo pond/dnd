@@ -8,7 +8,7 @@
 
 * (Seven Deadly Sins) The Next Destination: The Winter Of Our Content
 
-### Chapter One: The Return
+### Chapter One: The return
 
 * (Planet Of Lana) Elo & Lana: Their Last Moment Together Before The Skimmer Departs
 * (Kevin Graham - Boreal) Taiga: In Search Of Pathways - Divination Glitch / The Way Forward
@@ -28,7 +28,7 @@
 * (Genshin) Neath The Fountain: A Journalist, A Thief And A Warlock
 * (Blue Planet II) A Forest Awakens: Crossing The Bridge
 
-### Chapter Three: High Society
+### Chapter Three: High society
 
 * (Book Of The Bard) Finn's Boy: It's On!
 * (Genshin Shimmering Voyage Vol 4) La Nuit Fantastique: Purple Tentacles / Three Beautiful Elves
@@ -39,7 +39,7 @@
 * (Genshin) Harmonious Capitolium: Enjoying The Party / All Is Well On The Shore
 * (Genshin) Whisper Of Domus Aurea: The Golden Vault Revealed / Let's Go Home
 
-### Chapter Four: The Many Universes
+### Chapter Four: The many universes
 
 * (Honkai Star Rail) Omertà: The Badger, The Campestri And The Elk
 * (Witcher 3) The Moon Over Mount Gorgon: We Have Help Finding A Portal

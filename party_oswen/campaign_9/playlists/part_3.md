@@ -18,7 +18,7 @@
 * (Suzume) Hitchhike: The God Of Hazelnuts
 * (Genshin Jadeite) Trace Of Grace: Group Meal At The Tavern / "There Was Nothing Anyone Could Do"
 
-### Chapter 2: Matters Of The Mind
+### Chapter 2: Matters of the mind
 
 * (Honkia) Lost Ship: Charter To The Cliff
 * (Honkai) A Brew Of Storm: Bats Of The Perilous Climb (Orvil Dispelled)
@@ -30,7 +30,7 @@
 * (Rozen) Inside The Moon: Giant Bad News
 * (Mayflies) Your Great Escape: Fly To Your Future
 
-### Chapter 3: Needing A Hand
+### Chapter 3: Needing a hand
 
 * (Weathering With You) Eternity Above Clouds: Of Arkhan The Cruel
 * (Fantastic Beasts - Secrets) Ted And Pick: The Mind Scanner At The Cafe

@@ -8,7 +8,7 @@ Our expensive room has a terrace; we eat there. While we eat, Bel plays a new so
 
 Our friend at the door has told us that the vote counting and ratification will happen within the closed session. The outcome will be announced to the gathered public - typically comprised mostly of couriers and heralds - after "a few hours". Probably by late morning. It varies.
 
-We head into town, hoping to see if we can gauge any opinions on the vote, or the (newly introduced) news from the Oracle about the titans. It's surprisingly calm; people are resigned to the vote's outcome. Inafina listens out for conversations about the titans and the city's guardians; ADV perception 27; a few people are trying to carry on as normal but a lot of people are heading to the senate square. Of those who are staying around, survival of daily life is what takes front-of-mind - they don't have capactiy to deal with all of the "world breaking" concerns.
+We head into town, hoping to see if we can gauge any opinions on the vote, or the (newly introduced) news from the Oracle about the titans. It's surprisingly calm; people are resigned to the vote's outcome. Inafina listens out for conversations about the titans and the city's guardians; ADV perception 27; a few people are trying to carry on as normal but a lot of people are heading to the senate square. Of those who are staying around, survival of daily life is what takes front-of-mind - they don't have capacity to deal with all of the "world breaking" concerns.
 
 Inevitably, we end up drawn to the senate square too.
 

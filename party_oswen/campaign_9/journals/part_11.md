@@ -309,7 +309,7 @@ The sticks arrive in a cardboard cone, with a meaty sauce poured on top. Oswen o
 
 It's almost full - there must be some 40 people here, sat in two rows, two seats on one side and 3 on the other with a 5ft wide central aisle. Barely 3ft wide seats - cramped! - at least there's space for luggage at one end, all piled high in open-sided compartments. Of course we have to slow right down to be able to look at anyone. It's noisy with all the talk. A few watch us closely, most ignore. Oswen can't see much so she asks Orvil to perch on Kindle's shoulder, holds Kindle's hand and looks through Orvil. The deva is a distance ahead. Inafina tries to keep an eye out for anyone looking shady, but it's noisy and crowded, and smelly; her keener senses are overwhelmed somewhat and she can't really focus on anything (perception nat 1 + 7).
 
-At the end - nothing. Omid looks a bit concerned, but says they're OK to keep going. Outside, there are people smoking on the balcony, or skullduggery, or whatever! They go silent when we step out. 
+At the end - nothing. Omid looks a bit concerned, but says they're OK to keep going. Outside, there are people smoking on the balcony, or skullduggery, or whatever! They go silent when we step out.
 
 Car 11. There's a queue of people next to lavatories! Bel has to use the helm to scan inside them (!) since he doesn't have much choice, despite the invasion; in one, someone very relieved, and in the other someone very stressed. Money, work, life in general... This reminds him... There *were* a few "maybes" in the earlier cars. But now, with Omid, we're almost sure we're not missing anyone and if we find nothing, those "maybes" could warrant a closer look.
 
@@ -564,7 +564,7 @@ After some smalltalk, we get to business - the box. He recognises it straight aw
 
 She can't, but could with Comprehend. MK doesn't think it worthwhile now, but he can't read it either. He thinks the shapeshifter must've been some kind of Warlock. This is a rod of a pact-keeper; an embodiment of the strength of the pact between a warlock and their patron.
 
-(Huh. I guess now we're a target for *them*, too. Start forming an orderly queue behind Vrakir and Drax.)
+(Huh. I guess now we're a target for *them*, too. Start forming an orderly queue behind Vrakir and Klax.)
 
 "We can probably guess who the patron is" says MK "because the text is written in a language I've only ever seen when it has been used by creatures from the Far Realm. So this is an agent of one of the Great Old Ones. **What interest would the Great Ones have in the codex?!**"
 

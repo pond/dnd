@@ -30,7 +30,7 @@ A face appears on the cauldron. "Oh hello! Wonderful. What do you have there? Ro
 
 So we carefully (to avoid splashing) put the ingredients inside. She points to a stool to one side with a couple of bowls of some kind of sauce. The cauldron starts boiling as the food cooks.
 
-The cauldron starts smalltalk. Their name is **Caulbin**. We introduce ourselves. The cauldron has been here as long as they can remember; "I woke up in here". They vaguely remember who woke them. "She was a... Friend? But a bit of a nasty streak about her. Probably not so popular. She made me to create potions. But people say that something went wrong and instead, I developed a personality! Well I think it's better. I think I'm a lot better than a cauldron which can only make potions! Oh. I think it might be ready..." 
+The cauldron starts smalltalk. Their name is **Caulbin**. We introduce ourselves. The cauldron has been here as long as they can remember; "I woke up in here". They vaguely remember who woke them. "She was a... Friend? But a bit of a nasty streak about her. Probably not so popular. She made me to create potions. But people say that something went wrong and instead, I developed a personality! Well I think it's better. I think I'm a lot better than a cauldron which can only make potions! Oh. I think it might be ready..."
 
 But it's not quite and this gives us more time to talk. We mention Tovag; the cauldron thinks, and remembers **Mirianne**, the blacksmith's daughter who used to talk about it. But she hasn't been in a while. The cauldron would like to see her again. We agree to make enquiries. In another minute or two the food is ready; we thank them and ladle out food into our bowls. As we do, the cauldron chats about the history of Gloom.
 
@@ -201,7 +201,7 @@ Someone very skilled carefully separated the two. Oswen goes to Mirianne and sho
 
 She shows it to Oswen but can't read it herself. Oswen's Comprehend expires and she's forced to recast. People just stand a wait this time - which is quite stressful! - but then Bel announces he'll make some tea, getting Mirianne's help as a distraction. And Kindle starts to put up the dome. It'll feel safer.
 
-The spell kicks in; this is old arcane script. It describes a cult, in essence! It's a way to complete a ritual. It talks about what is required; how someone who can create a shield to hide an object. **How to disguise something from scrying.** It talks about the requirements of it; that one has to willingly give up something that they treasure most. Knowingly. Not "kill" it, but forever be separated from it. That thing which is treasured most, takes on the characteristics of the thing you're trying to hide. **Their essences are swapped. But that thing, given up willingly, must forever remain lost; if the caster ever sets eyes on it again, the spell immediately breaks.** 
+The spell kicks in; this is old arcane script. It describes a cult, in essence! It's a way to complete a ritual. It talks about what is required; how someone who can create a shield to hide an object. **How to disguise something from scrying.** It talks about the requirements of it; that one has to willingly give up something that they treasure most. Knowingly. Not "kill" it, but forever be separated from it. That thing which is treasured most, takes on the characteristics of the thing you're trying to hide. **Their essences are swapped. But that thing, given up willingly, must forever remain lost; if the caster ever sets eyes on it again, the spell immediately breaks.**
 
 Oswen doesn't know who wrote this or how. Ancient script either way. Must have been a learned mage.
 
@@ -579,80 +579,4 @@ Eloitious says, "I hope you understand I'll say goodbye to you here. Good luck. 
 
 We walk with Marvon to the main gate. The guards crank it open and he waves goodbye as we walk out onto the road, turning this time downwards, towards the small town.
 
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-DO NOT FORGET THE INN - THE CHEERFUL CAULDRON - COME BACK FOR THE CAULDRON!
-
-ASK KINDLE ABOUT MEETING YONDALLA SOME TIME
-ASK KAREM ABOUT SIABSUNGKOH SOME TIME (tell me more about your home)
-
-
-
-
-
-
-
-
 (End of Part 2.16)
-
-* SENDING STONE: We have a one-a-day cross-planar stone for Vi, Allustriel, Mordenkainen, Otto and Otiluke.
-* OTTO'S SONG: If we are in need, Bel plays this and it'll be heard across planes.
-* KNICK KNACKS: From Trade Gate for Fey Wild.
-* OSWEN TO MAKE SURE MAZTIKTA IS NOT MISTREATED
-
-
-SUMMARY OF THE EIGHT:
-
-* Jallarzi / Otiluke: Oerth, Greyhawke, ongoing fight to defend that city.
-* Vi: Establish comms, starting Toril.
-* Mordenkainen / Golden Vault: Find and secure artefacts - and find a way to destroy them!
-* Alustriel: Help with rod assembly
-* Zorhanna: has good skills to try and find the base of operations
-* Bigby: Evacuation. He is good at moving people between places and planes and he's small so gets overlooked!
-* Otto: World defence. He's happy with that - *diplomacy*, convincing governments to act together
-
-* Jallarzi and Otiluke - OERTH - before going, Jallarzi says to Oswen - **"I don't know what it is, but something in me tells me that you have a very important role to play; and there's a connection between my patron, myself and you. I am certain that our paths will cross again. I don't know how or when, but I know they will. Take care and thank you for everything you have done - for rising to the occasion when so few others I know would have.
-* Alustriel - will work on how to assemble the Seven Parts. Meanwhile, will FIND IGWILV/TASHA, then tell us where to go - get info about Vecna; an earlier version of Tasha in a mirror dimension; "The young Tasha doesn't know she turns bad and cannot know! She'll find out eventually, but we need her help."
-* Mordenkainen - GOLDEN VAULT: Two important artefacts to track down. Eye & Hand of Vecna. Stretch goal, Sword of Kas? **We are asked to find info on this if we can while waiting for Alustriel**. Rumour says that they can only be destroyed by a person using both the eye and hand together, who is killed using that sword. We will ask around at Outlands. MK simply says he'll check "the seedier planes"!
-* Vi with Bigby's help - TORIL, resistance. Portal via ruined tower outside Misty Forest & then who-knows-where. Otto also going, at least for some of the time, to see how they make all that work. It's a question of world defence for Otto - diplomacy, getting the groundwork done in advance, as much as possible.
-* Zorhanna - Observation at giant tower in Outlands and general recon. Trying to find what world Vecna might hit next. Otto can then travel to begin evacuations having "studied under Vi" at Toril. Zorhanna would follow quickly behind.
-
-OLDER STUFF
-
-* Jemima 'caretaker', Loren runs the bar
-* Tailor Tatoun arrived, got injured and left behind, decided to join Jemima and help out; still trades with his old company if they stop by (!)
-* Lawyer and bookseller Arden; lawyer; owes some kind of debt to Loren
-* Husband & wife, Orta and Llena. Nursed back to health here. Adoptive child **Malek**'s location? Maybe offer Sending to contact? Else they expect him to one day return
-* Jordun ex-slave tribes person wants to find others of his kind in Brimstone Hold (one more works on the docks already)
-* Half-orc Bart organises the caravans; just here as a trader
-
-"We haven't reached where we need to be yet, but we are a *long* way from where we started."
-
-OBLIGATIONS
-
-* Find a cure for Dukha, river folk, Shankarbhumi plane, outside Sagrapoor (well, The Manivarshan technically told us - something like unwillingly-given Unicorn blood)
-* One day we should return to the Fallen Bell Monastery, Outlands.
-* Inda Malayuri / Lambent Zenith -> Rod segment to Radiant Citadel, Deep Ethereal
-* Main library at Selgaunt, tell the librarian about libraries in Baldur's Gate and how it all works; how society maintains cohesion.
-
-PEOPLE
-
-* Alden for transport - Tea Street Transit
-* Across Loch Wynnice, Eliphus Adulare resides at Paliset Hall, wife Zorhanna
-
-LOOSE ENDS
-
-* Portal out - think of childhood, sneeze twice; portal back - do the jig the Campestri taught us, while they're calm and in their circle formation

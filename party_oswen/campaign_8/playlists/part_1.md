@@ -17,7 +17,7 @@
 * (Watership Down) Kehaar's Theme: The Wonder At The Carnival
 * (Watership Down, 2018) Good Times In Watership Down: Stealing A Kiss
 * (Honkai Star Rail) On Swords: Mystery Mine / Tiny Carnival / Discovering Kettlesteam
-* (Kung Fu Panda) Panda Po: Extravaganza
+* (Cowboy Bebop Heaven's Door) Yo Pumpkin Head: Extravaganza
 * (Genshin) Prowl The Shadows: Stories Of Mr Witch And Mr Light Overheard
 * (Genshin) The Mysterious Islands: No Special Mirrors
 * (Life On Our Planet: Chapter 2) A New World: A Teapot And A Carousel

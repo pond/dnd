@@ -34,7 +34,7 @@
 * (Spirited Away) Sixth Station: "Grey Was All Alone"
 * (Assassin's Creed 3) Farewell: Human Cost (Service At Waterdeep)
 * (Genshin) Old Tales Preserved: "I Like It At Sea"
-* (Beastmaster) Beastmaster 29: The Banner Of Skyreach; "Whether We Stand Side By Side Or Separated In The Arena Of Battle, We Fight Together, We Fight United - And We Fight As Friends."
+* (Leviathan) Leviathan Main Theme: The Banner Of Skyreach; "Whether We Stand Side By Side Or Separated In The Arena Of Battle, We Fight Together, We Fight United - And We Fight As Friends."
 * (Towering Inferno) Towering Inferno - An Architect's Dream: The Ore Delivery; "Safe Journey, King"
 
 ### Epilogue

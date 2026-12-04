@@ -35,11 +35,11 @@
 * (Sam Hulick) Flow State: Eagle Eye View
 * (Ni No Kuni The Movie) A Solemn Vow: "No Stronger Bonds Of Kinship" / A Royal Message / Difficult To Leave
 * (Genshin) A New Day With Hope: The Photo / Ushien's Dream Come True / Teleport
-* ...: Whirlwind At Silverymoon
+* (逆水寒之灵谷泽世 - EP) - 洞仙烟霞 (药王谷) =/= (Justice Online: Spirit Valley) - Mist And Clouds (Medicine King Valley)): Whirlwind At Silverymoon
 * (Genshin) Midday Prospects: Temo Reunited
 * (Genshin) Say My Name: The Checklist Montage
 * (Battlestar Galactica) Adama In The Memorial Hallway: The Changes Of Summit Hall
-* (Silent Running) Rejoice In The Sun: ...And Now, A Druid - Home Is Where Your Tower Is
+* (Silent Running) Rejoice In The Sun (Intentional Repeated Use): ...And Now, A Druid - Home Is Where Your Tower Is
 
 ### Epilogue
 
@@ -64,5 +64,10 @@
 * (Genshin Winds & Idylls) Startled: Post Credits - Open Sesame!
 
 ### Post Titles
+
+> * Riglan: Born DR 1381 (100 year birthday, 1491) - DR 1882 (501)
+> * Maireagh: Born ~DR 1330 (approx 150 y/o, 1491) - DR 1720 (390)
+> * Temo: ...avg 150
+> * Nethza: ...avg 90-150
 
 > *(The Elder Barge. It looks much older, but well maintained. Inside a mantlepiece above a fire; a feather duster runs over the 3D photo we saw before. Then we see the bar; an old halfling is wiping it down. He turns to a book of numbers and scratches his head, looking confused. A female voice calls, "Carp? Oh, don't worry, I'll get that - you know you've no head for numbers!". He chuckles - "Thanks dear! I'll make us some tea before bed" - and walks out of view)*

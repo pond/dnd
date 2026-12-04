@@ -37,7 +37,7 @@
 * (Beastmaster) Beastmaster 17: Temo Finds Unrayle's Sanctum; Thanking Dynath
 * (Doomsday) Grim Discovery: The Horror Of Heldorm
 * (Macross) Child MYUNG: Coming Up For Air - Escorted To Safety
-* (Ni No Kuni, White Witch) Te Showdown With Shadar: Ruk's Peril
+* (Ni No Kuni, White Witch) The Showdown With Shadar: Ruk's Peril
 * (Deus Ex Human Revolution) Jewel Of The Orient: Unrayle At Last, Lost; Divining Doom - "We Have To Keep Going Down"
 
 ### Chapter 4: The Fane

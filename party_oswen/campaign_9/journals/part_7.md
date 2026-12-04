@@ -489,7 +489,7 @@ Inafina listens; no noise; she opens the south corridor door. We quietly move ou
 * Inafina 28
 * Oswen 16
 * Bel 16
-* Kindle 19  
+* Kindle 19
 
 Inafina sees a glow up ahead. Inafina (perception 1+7) freezes! The light moves and disappears, but Inafina doesn't know where. She tries to *hear* it (adv perception 22). An echo; a door closing. As best she can reckon, something has gone into a door that has barracks beyond up the top of the stairs to the East. Figures it might be a salamander. We proceed to the door to the North corridor on our drawn map - all accurate so far! - and she can't hear anything, so cautiously opens it and peers northwards. A long corridor, light at the far end - flames. But they move. Another salamander.
 
@@ -544,7 +544,7 @@ We get a few feet along when Oswen squeezes Inafina's hand *very* hard, hoarse-w
 
 She starts moving again, pulling Oswen along. We get to the far end and there is a crack that Orvil-spider can squeeze through. Oswen uses Orvil to see what's in the room beyond.
 
-He emerges behind a tapestry. Once he's worked around that, he's in alarge, lavish room full of lavish beautiful tapestries - but all are burned; singed and blackened. There's a beautiful, soft flow of light from a large brazier in the middle, made of very polished brass inset with rubies. The fire within looks probably magical, casting beautiful shadows. Plush-looking silk cushions are scattered around. There's a large brass armchair, with singed, burned cushions. Upon an ornate marble table stands a set of brass goblets and a decanter which seems to be full of a ruby, glowing, firey wine, with bottles in a cabinet behind of the same. As if this all weren't strange enough, there's a fountain set in the floor, mosaic tiled, with the same liquid bubbling up from it.
+He emerges behind a tapestry. Once he's worked around that, he's in a large, lavish room full of lavish beautiful tapestries - but all are burned; singed and blackened. There's a beautiful, soft flow of light from a large brazier in the middle, made of very polished brass inset with rubies. The fire within looks probably magical, casting beautiful shadows. Plush-looking silk cushions are scattered around. There's a large brass armchair, with singed, burned cushions. Upon an ornate marble table stands a set of brass goblets and a decanter which seems to be full of a ruby, glowing, firey wine, with bottles in a cabinet behind of the same. As if this all weren't strange enough, there's a fountain set in the floor, mosaic tiled, with the same liquid bubbling up from it.
 
 As the four of us venture in, Orvil squeezes under the South edge door which is a sort of vestibule connecting the quarters, this room and it *does* have a grand door to the West which would lead to the audience chamber if our drawn map is accurate, although our drawn map shows only a secret door (we think) in the South-West corner of the room we're in. Oswen connects Bel's hand with Inafina, says "I'll just be a few seconds - be right back" and goes there to investigate. Investigation 23. Moving a tapestry aside she sees a bit of a shimmer in the wall which her hand passes through, to touch the back of another tapestry.
 

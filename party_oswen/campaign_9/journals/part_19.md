@@ -322,13 +322,13 @@ Our angle is - there's no profit in chaos. And we have no interest in crime, thi
 
 Oswen also mentions that the Dead Three *might* be compelled to act. And here, we find believers; this "faction" is very mysterious to them - taking form on the ground as one cult for each of the Three; this Guild is something else. Nine Fingers thinks they're not to be reasoned with. One of the cults is comparatively reasonable, but the other two are fully crazy! Any way she looks at it, she thinks there's no way to involve them.
 
-"So, are you minded to use your resources and do you *have* the resources to both help in defence and maybe, I mean, how can we even alert the Guard?" 
+"So, are you minded to use your resources and do you *have* the resources to both help in defence and maybe, I mean, how can we even alert the Guard?"
 
 They laugh at that. "The Guard? you really think the Guard give a shit about Baldur's Gate?"
 
 Oswen says, "They make money out of this place. They don't make money out of being forced out it, or outright murdered."
 
-"The Flaming Fist is the most corrupt of *all* of the militia in this city. And that's saying a lot." 
+"The Flaming Fist is the most corrupt of *all* of the militia in this city. And that's saying a lot."
 
 Well, at least we can work on that ourselves if we feel we should. But we're told that there might be a way we can help. If we can find out information on who the higher-ups in the cult are, especially *where* they are, then this could be leaked to the cult of Baal. "They'd enjoy having that target!" she says.
 
@@ -356,7 +356,7 @@ She turns to someone. "Fix the roof!" - and walks off.
 
 Oswen says, "Sorry about the dock duty..." and starts to leave the way we came in. So we get back onto the dock. Well, now what! Bel says, "rats. We're so far away from a warm bed." Amen. It's a long walk home.
 
-We trudge along and Oswen fills in the details for bits of that conversation that wouldn't have made sense given she'd never had time to fully explain the scrying. 
+We trudge along and Oswen fills in the details for bits of that conversation that wouldn't have made sense given she'd never had time to fully explain the scrying.
 
 As we trudge home, Bel points at a building; "What is *that?*". It's beautifully lit by colourful shafts of magical light. It's tall and round, topped by a dome made by what looks like stained glass, with lights playing from within showing both there and on tall windows that spiral up the walls. The shafts of colourful light that catch the eye initially are in fact shining *out* through that dome. It's almost a tower, but each level of the building is floating! There are gaps in between, connected by stairs that don't seem to be load bearing. The whole thing is held together by magic, it seems.
 
@@ -372,12 +372,12 @@ A ceramic disc descends, ridden by a severe-looking black-haired gnome with horn
 
 Once we're floating up on the disc - magically enlarged - she says, "News travels fast. Rumour had it that you might be through here."
 
-She starts with potions, looking for things that can help with fire. She has three potions of fire resistance. 200gp each. And another one, "a potion of psychic resistance, I have only one!" - 250gp. 
+She starts with potions, looking for things that can help with fire. She has three potions of fire resistance. 200gp each. And another one, "a potion of psychic resistance, I have only one!" - 250gp.
 
 * Fire resistance x 3 - 200gp (Oswen has one, fortunately, so that's one for everyone else)
 * Psychic resistance x 1 - 250gp (Inafina has this for now)
 
-Well, we'll take thsoe, but anything else? After a bit of to-and-fro, Gilligun says there's a "very rare item..." - we're taken to another level. She's looking for "...purple, silver trim, like a short riding cloak!" - she eventually finds it. Oswen recognises it. "Oooh!" - it's a mantle of spell resistance. 4,700gp.
+Well, we'll take those, but anything else? After a bit of to-and-fro, Gilligun says there's a "very rare item..." - we're taken to another level. She's looking for "...purple, silver trim, like a short riding cloak!" - she eventually finds it. Oswen recognises it. "Oooh!" - it's a mantle of spell resistance. 4,700gp.
 
 Oswen checks her notes and asks about a Psychic Lance scroll. Yep! 2,400gp.
 
