@@ -6,7 +6,7 @@ A young Vecna has shouted - "Don't let it see you! Use the crystals! Keep runnin
 
 Insight - the dead regent killed his brother to become king. The dead faceless had been pretending to be something they were not. And Francesc's reflection on the strange crystal wall had animated and stepped through; a sort of mirror entity, looking like but not Francesc. The towering creature she's facing is a Nightwalker.
 
-The Faceless attacks Thorin-Quetz. Despite marshal advantage, hit, miss, miss - 19 damage taken in total. Penny hits the red gem and runs in toa ttack the creature - hits, with Divine Smite - 40 damage! ADV PER check, nat 20 -> 22 - she notices that she's had a very solid hit, but it's barely scratched. She calls out to Francesc, "I think it's best to try and avoid this rather than kill it?!" and only *now* does Francesc say that a young Vecna said "don't let it see you!"
+The Faceless attacks Thorin-Quetz. Despite marshal advantage, hit, miss, miss - 19 damage taken in total. Penny hits the red gem and runs in to attack the creature - hits, with Divine Smite - 40 damage! ADV PER check, nat 20 -> 22 - she notices that she's had a very solid hit, but it's barely scratched. She calls out to Francesc, "I think it's best to try and avoid this rather than kill it?!" and only *now* does Francesc say that a young Vecna said "don't let it see you!"
 
 The entire room seemed to rumble when she struck the creature. She wonders if these are coupled. Second hit - about 18. The cavern vibrates again, but less of a rumble. Penny shouts, "This thing and the prison are linked! It's Vecna we want, not this thing!" (She also heals 10 via Francesc's healing spirit spell).
 
@@ -158,7 +158,7 @@ Penny wants to be within striking range of Vecna, since she now believes Urth - 
 
 But she figures this isn't real? And this isn't the same Vecna of a moment ago either. This is some kind of Aberration? It matches her Oath... She swings, hits, L5 Divine Smite. 48 damage. She says, "I'm sorry. You merged with... With *it*. I don't know what you are. But this reality is false." She swings again and hits, for 15 more damage.
 
-Thorin wants to get close to Vecna too - and like everyone else, that means he is. He casts Primal Savagery, his fingernails turning into massive, acidic claws, attacks and hits. 28 damage! He rips into Vecna. Vecna... Melts. Yikes. Thorin feels the very fabric of this reality starting to fail. As the last shred of Vecna disappears, as the reality that we realise in the moment *Young Vecna was holding together* fails, then we hear a whisper...
+Thorin wants to get close to Vecna too - and like everyone else, that means he is. He casts Primal Savagery, his fingernails turning into massive, acidic claws, attacks and hits. 28 damage! He rips into Vecna. Vecna... Melts. Yikes. Thorin feels the very fabric of this reality starting to fail. As the last shred of Vecna disappears, as the reality that we realise in the moment *Young Vecna was holding together* fails, he hears a whisper...
 
 **"I didn't mean anyone any harm. I just wanted to be left alone. I just wanted to *live*."**
 
@@ -203,7 +203,7 @@ Flurth PER dirty 20. Both arrows went in, both connected, but the damage levels 
 
 Flurth thinks - "what about Wish?"
 
-_...All I've ever wanted was to kill Vecna, that's all that's ever mattered in my short life, so I wish he wasn't protected anyore..._
+_...All I've ever wanted was to kill Vecna, that's all that's ever mattered in my short life, so I wish he wasn't protected anymore..._
 
 **He Wishes that the Globe is no longer effective at protecting Vecna.**
 
